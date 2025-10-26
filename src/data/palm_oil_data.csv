@@ -1,0 +1,5 @@
+region,price_index,farmer_income,import_volume
+North,100,50000,2000
+South,105,52000,1800
+East,102,51000,2100
+West,98,49500,1900
